@@ -2,6 +2,10 @@
 
 # Laravel Go Page Cache
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-page-cache?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-page-cache/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-page-cache/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-page-cache/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-page-cache?style=flat-square)](LICENSE.md)
+
 Full-page cache for guest `GET` requests in [Laravel for Go](https://go.laravel.com), with runtime controls:
 
 - pause / resume;
