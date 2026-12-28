@@ -2,6 +2,7 @@ package pagecache_test
 
 import (
 	"fmt"
+	"strconv"
 	"testing"
 
 	laravel "go.laravel.com"
@@ -30,6 +31,10 @@ type User struct {
 	ID       int64
 	Password string
 }
+
+func (u User) AuthIdentifier() string    { return strconv.FormatInt(u.ID, 10) }
+func (u User) AuthPassword() string      { return u.Password }
+func (u User) AuthRememberToken() string { return "" }
 
 func TestCachesGuestPagesAndBypassesVisitors(t *testing.T) {
 	renders := 0
